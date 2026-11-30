@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>YouTube Carousel</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #111;
+            color: white;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 30px;
+        }
+
+        /* Main container */
+        .container {
+            border: 2px solid #aaa;
+            border-radius: 12px;
+            padding: 20px;
+            min-height: 90vh;
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        /* Carousel heading */
+        .header {
+            border: 2px solid #aaa;
+            border-radius: 12px;
+            height: 280px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 40px;
+            font-weight: bold;
+        }
+
+        /* Cards section */
+        .cards {
+            display: flex;
+            justify-content: space-between;
+            gap: 30px;
+            padding: 0 5px;
+        }
+
+        /* Individual card */
+        .card {
+            border: 2px solid #aaa;
+            border-radius: 12px;
+            width: 25%;
+            height: 365px;
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card h2 {
+            font-size: 32px;
+            margin: 0 0 20px;
+        }
+
+        .card p {
+            font-size: 25px;
+            margin: 0;
+        }
+
+        /* Watch button */
+        .card button {
+            margin-top: auto;
+            background-color: #243d65;
+            color: white;
+            border: 2px solid #aaa;
+            border-radius: 12px;
+            padding: 12px 5px;
+            font-size: 28px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .card button:hover {
+            background-color: #4169a0;
+        }
+
+        /* Footer */
+        .footer {
+            border: 2px solid #aaa;
+            border-radius: 12px;
+            padding: 18px;
+            text-align: center;
+            font-size: 28px;
+            margin-top: auto;
+        }
+
+        /* Mobile responsive design */
+        @media (max-width: 700px) {
+            body {
+                padding: 12px;
+            }
+
+            .header {
+                height: 180px;
+                font-size: 30px;
+            }
+
+            .cards {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .card {
+                width: 100%;
+                max-width: 350px;
+                height: 300px;
+            }
+
+            .footer {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header section -->
+        <div class="header">
+            Carousel
+        </div>
+
+        <!-- YouTube cards -->
+        <div class="cards">
+
+            <div class="card">
+                <h2>youtube</h2>
+                <p>card</p>
+                <button onclick="window.open('https://www.youtube.com', '_blank')">
+                    watch now
+                </button>
+            </div>
+
+            <div class="card">
+                <h2>youtube</h2>
+                <p>card</p>
+                <button onclick="window.open('https://www.youtube.com', '_blank')">
+                    watch now
+                </button>
+            </div>
+
+            <div class="card">
+                <h2>youtube</h2>
+                <p>card</p>
+                <button onclick="window.open('https://www.youtube.com', '_blank')">
+                    watch now
+                </button>
+            </div>
+
+        </div>
+
+        <!-- Footer section -->
+        <div class="footer">
+            copyright - Yourname
+        </div>
+
+    </div>
+
+</body>
+</html>
